@@ -50,7 +50,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:autoLink="web"
-        android:text="https://github.com/afiq-ship-it/UnitTrustCalculator"
+        android:text="https://github.com/afiq-ship-it/UnitTrustCalculator.git"
         android:textColorLink="@android:color/holo_blue_dark"
         android:textSize="16sp" />
 
